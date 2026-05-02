@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universo de Frutas y Verduras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="snd-fondo" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-17.mp3"></audio>
+    <audio id="snd-pop" src="https://actions.google.com/sounds/v1/water/pop.ogg"></audio>
+    <audio id="snd-exito" src="https://actions.google.com/sounds/v1/cartoon/clown_horn_honk.ogg"></audio>
+
+    <header>
+        <div class="header-content">
+            <h1>🍎 El Universo Saludable 🥦</h1>
+            <button id="btn-musica">🎵 Activar Música</button>
+        </div>
+        <div class="puntos-contenedor">
+            🌟 Has descubierto: <span id="puntos">0</span>
+        </div>
+    </header>
+
+    <main id="contenedor-juego" class="grid-universo">
+        </main>
+
+    <div id="overlay" class="overlay hidden"></div>
+
+    <div id="modal-pregunta" class="modal hidden">
+        <div id="juego-emoji" class="gran-emoji"></div>
+        <h2>¿Qué soy?</h2>
+        <div class="botones-juego">
+            <button onclick="chequear('fruta')" class="btn-fruta">🍎 FRUTA</button>
+            <button onclick="chequear('verdura')" class="btn-verdura">🥦 VERDURA</button>
+        </div>
+        <p id="error-txt" class="error-msg hidden">¡Casi! Intenta otra vez 🤔</p>
+    </div>
+
+    <div id="modal-exito" class="modal hidden exito-borde">
+        <h2 style="color: #2b8a3e;">¡MUY BIEN! 🎉</h2>
+        <p id="beneficio-txt" class="p-info"></p>
+        <div class="actividad-real">
+            <strong>🎯 Reto en casa:</strong>
+            <p id="reto-txt"></p>
+        </div>
+        <button id="btn-continuar" class="btn-grande">¡Siguiente!</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
